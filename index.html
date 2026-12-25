@@ -20,24 +20,89 @@
         <p>
             <em>By <a href="https://hackclub.enterprise.slack.com/team/U0BLMDEHKT2">@aql</a></em>
         </p>
+        <br>
+        <p><em> WARNING: This is NOT perfect, so expect both bugs in the interactive parts, and some incorrect,
+                oversimplified, or
+                missing information.</em></p>
     </header>
     <div class="page">
         <main class="article">
             <section id="history">
                 <h2>The History</h2>
-                <p>hello! just a test :3</p>
+                <p>The internet is older than you probably think at first. It was originally an effort from scientists
+                    to interconnect computers.</p>
+                <p> In the 1950s, computer science was just emerging, and they began to
+                    consider "time-sharing" among users, which is splitting a computing resource among many users or
+                    tasks in small slices of time. Later, they thought about potentially doing so over wide area
+                    networks
+                    (WANs).</p>
+                <p>In 1969, the Advanced Research Projects Agency (ARPA) awarded contracts to get people to develop the
+                    ARPANET. It was the first WAN packet-switching network. (Packet switching is putting data in
+                    predetermined sized chunks and sending them individually, a name for which being "packets".) ARPANET
+                    was used for Telnet (Early SSH basically) and FTP (Mostly emails) and was used all the way until
+                    1990!</p>
+                <p>There were many packet-switching networks back in the 70s, but those were still not "the internet",
+                    but rather WANs that did basic things. In 1989-1990, Tim Berners Lee, a British computer scientist
+                    working at CERN in Switzerland created what is called the World Wide Web. It linked hypertext files
+                    into an information system and made them available to anyone on the network. It was NOT the first
+                    internet, but it is the internet you mean when you say "the internet" and the one I'll be referring
+                    to the most. It made things like
+                    near-instant
+                    communication, forums, blogs, social networking, and online shopping possible.</p>
+                <p>This was called Web 1.0, from 1989-2004, which brought static pages (instead of the dynamic HTML we
+                    have
+                    today), virtual guestbooks, a crap ton of gifs, and and more. Things were also very basic looking
+                    and pretty much everyone made their own blog or website. We started running out of IPv4 addresses
+                    and IPv6 very slowly started being implemented. ARPANET, as earlier mentioned, was also discontinued
+                    during this time. Internet during this time was slow and actually just phone calls. Your computer
+                    would use a modem connected to your landline and would "dial-up" the number that belonged to the
+                    server you were trying to reach. More on this later.</p>
+                <p>From 2004 until now (Late-2026) is what is called Web 2.0 and has been mostly focused on ease of
+                    access/use and lots of UGC. There were lots of social media networks, more blogs, wikis, video
+                    sharing services, hosted services, and web apps. There was the mobile revolution, with smartphones,
+                    netbooks, and tons of apps and app stores. We don't know where the internet is going, and while
+                    there is no official or widely accepted Web 3.0, some people talk about it. This is because there
+                    just simply isn't a big milestone or massive change big enough to make 3.0 happen.</p>
             </section>
             <section id="bts">
-                <h2>The Physical Side</h2>
-            </section>
-            <section id="names">
-                <h2>Names, Numbers, and Addresses</h2>
-            </section>
-            <section id="protocols">
-                <h2>The Protocols</h2>
-            </section>
-            <section id="coms">
-                <h2>The Language of Computers</h2>
+                <h2>What's going on back there?</h2>
+                <p>While you are just trying to search the web, computers are doing a lot behind the scenes, quietly
+                    (Sometimes loudly). But what are they doing?</p>
+                <p>This section will only go over the modern way of connecting. Things like dial-up have been left out.
+                </p>
+                <p>Let's follow what your computer does if you want to visit a website. For example, <a
+                        href="https://hackclub.enterprise.slack.com/archives/CB19EP4MC">#memes</a>!</p>
+                <h3>The Physical Side</h3>
+                <p>To start off, let's trace the path your computer takes to reach those sweet sweet memes. As you know,
+                    data is in binary, 1s and 0s at the most basic level, which is also what computers can understand
+                    . Let's assume we are using Wi-Fi to do this. Your Wi-Fi card or interface modulates the data to
+                    turn it into a radio wave. This is then picked up by your modem which demodulates it, turning
+                    it back into binary. Your router decides where the request should go and encodes it according to the
+                    cable type the data will be taking and the protocol used, also sometimes converting the data to
+                    light for fiber optics (that's a separate device called an ONT). Most common are ethernet and fiber
+                    optics.
+                    Ethernet is over, nowadays, twisted pairs of copper wires carrying the binary data, while fiber
+                    optic cables have a very thin strand of glass fiber (sometimes more) and light pulses get
+                    sent down this fiber. Fiber can usually go only one way, but you can just have more fibers, or use
+                    separate wavelengths of light. But neither cable
+                    type is perfect. Over distance, you lose either electrons in an ethernet cable, or light in fiber.
+                    That's why there are relay stations, to boost the signal before sending it back down its path. The
+                    cable reaches your ISP. There, if its ethernet, it could get coverted to light and sent down fiber
+                    optics or radio waves and sent through satellites, but could also be passed down to other stations
+                    and stuff. If a fiber cable left your house, it has a long journey after a visit to your ISP. There
+                    are many places it needs to visit like aggregation sites where traffic from many local connections
+                    is combined into one, Points of Presence where your ISP has networking stuff and connections to
+                    other networks, Internet Exchange Points where different networks connect and exchange traffic, and
+                    data centers where there is a bunch of networking infrastructure. Light signals are almost never
+                    converted to radio waves and sent via satellites because submarine cables are just capable enough to
+                    not go through the hassle. Finally, these light pulses are sent through under-sea "submarine cables"
+                    so Blåhaj can chomp them /j. But one way or another,
+                    the data reaches the Slack servers. There, light is converted back into electrical pulses and radio
+                    waves already got there as electricity, so they don't change. Slack does some Slack-ing, and the
+                    result is sent to you the same way, just in reverse.</p>
+                <h3>Names, Numbers, and Addresses</h3>
+                <h3>Protocols</h3>
+                <h3>Beeps and Boops</h3>
             </section>
             <section id="old-days">
                 <h2>Back in My Day...</h2>
@@ -47,10 +112,6 @@
             </section>
             <section id="rules">
                 <h2>Who Makes the Rules?</h2>
-            </section>
-            <section id="slack">
-                <h2>So You Want to Access <a href="https://hackclub.enterprise.slack.com/archives/CB19EP4MC">#memes</a>?
-                </h2>
             </section>
         </main>
         <aside class="sidebar"></aside>
